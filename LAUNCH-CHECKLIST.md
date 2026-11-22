@@ -18,7 +18,7 @@ The site lives in `site/`. Mosquito edits **site/content.js** (words, links) and
 - [ ] Rewrite the 30 "Today in China" drafts in her own voice (can happen after launch)
 
 ## Setup
-- [x] Master copy: GitHub repo PedPuj/mosquito888, published by Cloudflare Pages
+- [x] Master copy: GitHub repo PedPuj/mosquito888, published by Cloudflare Pages (free plan) at https://mosquito888.pages.dev
 - [ ] Invite Mosquito to the GitHub repo as a collaborator (needs her GitHub username)
 - [ ] Formspree form → FORM_ENDPOINT in content.js
 - [ ] Domain (optional), e.g. mosquito888.com
