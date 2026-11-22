@@ -24,4 +24,3 @@ The site lives in `site/`. Mosquito edits **site/content.js** (words, links) and
 - [ ] Domain (optional), e.g. mosquito888.com
 - [ ] Bad-language warning on the form (another friend is doing this; hook point is marked in app.js)
 - [ ] Before adding new photos, run: `python3 -I tools/strip_photo_metadata.py site/images`
-- [ ] Set showDoodleSpots back to false
