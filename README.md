@@ -13,8 +13,9 @@ Website for Mosquito: English–Chinese interpreter and guide in Guangdong.
 | What's missing before launch | `LAUNCH-CHECKLIST.md` |
 
 ## How changes go live
-This repository is the **master copy**. Netlify publishes the `site` folder
+This repository is the **master copy**. Cloudflare Pages (free plan) publishes the `site` folder
 automatically every time a change is saved to the `main` branch, usually within a minute.
+The free plan allows 500 updates a month, so there's no need to worry about saving often.
 
 Easiest way to edit (no software needed):
 1. Open the file on github.com, e.g. `site/content.js`.

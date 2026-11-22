@@ -18,7 +18,8 @@ The site lives in `site/`. Mosquito edits **site/content.js** (words, links) and
 - [ ] Rewrite the 30 "Today in China" drafts in her own voice (can happen after launch)
 
 ## Setup
-- [ ] Decide who keeps the master copy (suggestion: one GitHub repo, Netlify publishes from it)
+- [x] Master copy: GitHub repo PedPuj/mosquito888, published by Cloudflare Pages
+- [ ] Invite Mosquito to the GitHub repo as a collaborator (needs her GitHub username)
 - [ ] Formspree form → FORM_ENDPOINT in content.js
 - [ ] Domain (optional), e.g. mosquito888.com
 - [ ] Bad-language warning on the form (another friend is doing this; hook point is marked in app.js)

@@ -1,0 +1,7 @@
+# Cloudflare Pages headers. Words and code change often: always check for a new version.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/*.js
+  Cache-Control: public, max-age=0, must-revalidate
