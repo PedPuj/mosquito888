@@ -4,7 +4,7 @@ The site lives in `site/`. Mosquito edits **site/content.js** (words, links) and
 
 ## From Mosquito
 - [ ] WeChat ID and email, in the order she checks them fastest (CONTACT in content.js)
-- [ ] Instagram handle spelling confirmed: currently `mosuqito0912` (probably `mosquito0912`?)
+- [x] Instagram handle confirmed: `mosquito0912`
 - [ ] Approve the story text (STORY in content.js)
 - [ ] Reviews: photos of guest reviews → typed into REVIEWS (first names only)
 - [ ] Photos, with these exact names in site/images/:

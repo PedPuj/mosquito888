@@ -30,8 +30,8 @@ var CONTACT = [
    copy their message and send it to you themselves. */
 var FORM_ENDPOINT = "";
 
-/* Instagram handle WITHOUT the @. ⚠️ Check the spelling before launch! */
-var INSTAGRAM = "mosuqito0912";
+/* Instagram handle WITHOUT the @. */
+var INSTAGRAM = "mosquito0912";
 
 
 /* ---------- 2. NUMBERS ABOUT YOU ----------
